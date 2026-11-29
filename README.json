@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "Jinfeng-Xu",
             "repo": "Multimodal-Recommendation-Library",
-            "stars": 331,
+            "stars": 332,
             "topics": [
               "deep-learning",
               "multimedia-recommendation",
@@ -1546,7 +1546,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:56:52.324Z",
+    "last_updated": "2026-11-29T08:50:43.097Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TMM'26] Continuously Updated Awesome Multimodal Recommendation Paper List",
